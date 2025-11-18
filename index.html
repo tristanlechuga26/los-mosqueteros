@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookStore - Tu Tienda de Libros Online</title>
+    <meta name="description" content="Descubre los mejores libros en nuestra tienda online. Nuevos lanzamientos, ofertas especiales y más.">
+    <meta name="keywords" content="libros, tienda online, lectura, ofertas, libros nuevos">
+    
+    <meta property="og:title" content="BookStore - Tu Tienda de Libros Online">
+    <meta property="og:description" content="Descubre los mejores libros en nuestra tienda online">
+    
+    <meta name="twitter:title" content="BookStore - Tu Tienda de Libros Online">
+    <meta name="twitter:description" content="Descubre los mejores libros en nuestra tienda online">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #dbeafe;
+            --accent-color: #f59e0b;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --border-color: #e5e7eb;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text-primary);
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-2 rounded-lg bg-[var(--primary-color)] text-white hover:opacity-90 transition-opacity;
+        }
+        
+        .btn-secondary {
+            @apply px-6 py-2 rounded-lg border-2 border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-[var(--secondary-color)] transition-colors;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Carousel.js"></script>
+    <script type="text/babel" src="components/ProductSidebar.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="utils/bookData.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
